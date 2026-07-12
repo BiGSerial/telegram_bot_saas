@@ -1,0 +1,122 @@
+[
+  {
+    "file": "001-domain-overview.md",
+    "sha256": "372710d168cc9c7804b00ddd300ecb4c242065e04b2888df43cef621c1d11a15",
+    "bytes": 1811
+  },
+  {
+    "file": "002-tenant.md",
+    "sha256": "46008fcb123d388e09a0d6821b42a11862cd7d7cc814c892f4519d0fc75867f3",
+    "bytes": 1271
+  },
+  {
+    "file": "003-user.md",
+    "sha256": "4e2d3d1ac8eea5c3813a82bf8c44e5e857e02af1532ba590b88eecae0c3470ab",
+    "bytes": 1035
+  },
+  {
+    "file": "004-role-permission.md",
+    "sha256": "03f39363d6f74706f466643c9306cde5edfbb20ed7ca83a28e93a05f0236a7ab",
+    "bytes": 1003
+  },
+  {
+    "file": "005-telegram-bot.md",
+    "sha256": "9730d11deb210f04149f64e3688bebcb36be3b52c44cd7b336756e4d6c3f5af4",
+    "bytes": 1873
+  },
+  {
+    "file": "006-bot-credential.md",
+    "sha256": "1ca377736cd3f80f5244b873aca434431785fe8120c86d4c4e08d6766d37dc31",
+    "bytes": 1149
+  },
+  {
+    "file": "007-telegram-chat.md",
+    "sha256": "2e89e9de22e8188038789e7967769fcfe3c385288e08dcc0e93a0ac499b6f3d9",
+    "bytes": 1348
+  },
+  {
+    "file": "008-chat-capability.md",
+    "sha256": "405b88e692023ec9b3d03bcaf500a777472db809e3f9dde2655aa8dec9c52009",
+    "bytes": 1162
+  },
+  {
+    "file": "009-access-plan.md",
+    "sha256": "20de5723c4edfe6ad21d6780aacb874de70526696abc5e6cc2118a1f767fb850",
+    "bytes": 1065
+  },
+  {
+    "file": "010-subscription.md",
+    "sha256": "25d5749466ae82d8b3acdbe5efa5d0fa3c7cb368d5af618d0e61ca44a695eff2",
+    "bytes": 1331
+  },
+  {
+    "file": "011-ticket.md",
+    "sha256": "6a0f5cfb4be0b67ecd43fc7692fa8635fcf0464946859baa57238538ccb0a448",
+    "bytes": 1256
+  },
+  {
+    "file": "012-invite-link.md",
+    "sha256": "73ee4cb086fa80cfb082c60b83f0b945cca125d208868f88594b9f579bf55d91",
+    "bytes": 1205
+  },
+  {
+    "file": "013-join-request.md",
+    "sha256": "b0a3500298a36166d7ec95ef07122418b028afcfc9c2348f2c9a3f837c9e606c",
+    "bytes": 1033
+  },
+  {
+    "file": "014-membership.md",
+    "sha256": "c448459ee0d699d28646d9c128a59dd1c6341940465aa2fc79566fcf13f1154f",
+    "bytes": 1063
+  },
+  {
+    "file": "015-access-revocation.md",
+    "sha256": "471349ff9e0a24a93920b14b086f44d7e75c0fb7d479ca555e85c011b7c7a5ec",
+    "bytes": 1084
+  },
+  {
+    "file": "016-external-webhook.md",
+    "sha256": "45fd270e5cb39d0088d6c372671a8cd51e7ce567ee3fffb1819d93efd668adf9",
+    "bytes": 1169
+  },
+  {
+    "file": "017-telegram-update.md",
+    "sha256": "008940a81bfc1d5e4840cb114fd76b40fdc4ea4e3dd8593b2e12b2a8bc57f20a",
+    "bytes": 1287
+  },
+  {
+    "file": "018-audit-log.md",
+    "sha256": "3a3fd063ba8ef46338f4a9066b306f3067e77a50e6477534a446f6c6c1a19033",
+    "bytes": 900
+  },
+  {
+    "file": "019-notification.md",
+    "sha256": "fcdb717f2614ef7e371b09e97f14a7d5013777d538c43b8cca3c841db7a5c6df",
+    "bytes": 863
+  },
+  {
+    "file": "020-background-job.md",
+    "sha256": "ce81e69bdbdfaf3a5d874fa93963920e0c2c83c117f005ae38df19169f906c95",
+    "bytes": 1095
+  },
+  {
+    "file": "021-domain-events.md",
+    "sha256": "2858260356abf31753ecabf4f13f1d54a95712cc7f4213e4b7ad328f0825033c",
+    "bytes": 1081
+  },
+  {
+    "file": "022-data-relationships.md",
+    "sha256": "a98b9c922fea1289bb496fa2d8926b14939dbf27b060df7cdff316145ceebb2a",
+    "bytes": 1387
+  },
+  {
+    "file": "023-agent-implementation-checklist.md",
+    "sha256": "c8d2a100da753cee8bdc15568a31f5d4605e770ba78acd7dea5fbb17d2e79c4c",
+    "bytes": 1411
+  },
+  {
+    "file": "README.md",
+    "sha256": "67337d63f65c746692e7a650f8b02f7d85a89bfb2d7e88a9228330b8f52ed6c0",
+    "bytes": 869
+  }
+]
